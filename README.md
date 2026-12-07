@@ -1,5 +1,7 @@
 # Albumentations
 
+> **This repository is archived.** Development continues in [AlbumentationsX](https://github.com/albumentations-team/AlbumentationsX) (AGPL-3.0 or commercial license). Current documentation: [albumentations.ai](https://albumentations.ai/docs/).
+
 [![PyPI version](https://badge.fury.io/py/albumentations.svg)](https://badge.fury.io/py/albumentations)
 ![CI](https://github.com/albumentations-team/albumentations/workflows/CI/badge.svg)
 [![PyPI Downloads](https://img.shields.io/pypi/dm/albumentations.svg?label=PyPI%20downloads)](https://pypi.org/project/albumentations/)
